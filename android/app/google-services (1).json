@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "527696785578",
+    "project_id": "leetcode-c664e",
+    "storage_bucket": "leetcode-c664e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527696785578:android:a53ceb5e21410b2192a0d3",
+        "android_client_info": {
+          "package_name": "com.leetcode"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3QQT498NMC7SWWgonslygWSNObJeoOtE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
